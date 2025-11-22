@@ -1,76 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anjan</title>
- 
+
     <link rel="shortcut icon" href="assets/img/logo.ico" type="image/x-icon">
 
     <!--Bootsrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 
     <!-- Particle js -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"
+        type="text/javascript"></script>
 
     <!-- Textllate -->
     <link rel="stylesheet" href="assets/vendore/texllate/animate.css">
 
     <link rel="stylesheet" href="style.css">
-    
+
 </head>
+
 <body>
 
-    <section id="Ovel" class="mb-4"> 
+    <div class="container">
 
-        <div class="row">
-            <div class="col-md-1"></div>
-            <div class="col-md-10">
-                <div class="d-flex justify-content-center align-items-center" style="height: 80vh;">
-                    
 
-                    <canvas id="canvasOne" width="500" height="500" style="position: absolute"></canvas>
 
-                    <div id="AnjanHood">
+        <section id="Ovel" class="mb-4">
 
-                        <div class="square">
-                            <span class ="circle"></span>
-                            <span class ="circle"></span>
-                            <span class ="circle"></span>
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-10">
+                    <div class="d-flex justify-content-center align-items-center" style="height: 80vh;">
+
+
+                        <canvas id="canvasOne" width="500" height="500" style="position: absolute"></canvas>
+
+                        <div id="AnjanHood">
+
+                            <div class="square">
+                                <span class="circle"></span>
+                                <span class="circle"></span>
+                                <span class="circle"></span>
+                            </div>
+
                         </div>
 
+
                     </div>
+                    <h5 class="text-light text text-center">Hi, I'm Anjan</h5>
+                    <h5 class="text-light text text-center">Ask me anything</h5>
 
+                    <div class="col-md-12 mt-4 ">
+                        <div class="text-center">
+                            <div id="TextInput" class="d-flex">
 
+                                <input type="text" class="input-field" name="chatbox" id="chatbox"
+                                    placeholder="type here ...">
+                                <button id="MicBtn" class="glow-on-hover"><i class="bi bi-mic"></i></button>
+                                <button id="ChatBtn" class="glow-on-hover"><i class="bi bi-chat-dots"></i></button>
+                                <button id="SettingsBtn" class="glow-on-hover"><i class="bi bi-sliders"></i></button>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <h5 class = "text-light text text-center">Hi, I'm Anjan</h5>
-                <h5 class = "text-light text text-center">Ask me anything</h5>
+                <div class="col-md-1"></div>
             </div>
-            <div class="col-md-1"></div>
-        </div>
 
-    </section>
+        </section>
 
-      <!--Jquery  -->
-   	 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <section id="SiriwWve" class="mb-4" hidden>
+            <div class="containe">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="d-flex justify-content-center align-items-center" style="height : 100vh;">
+                            <div class="">
+                                 <p class="text-start text-light mb-4 siri-message">Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis optio soluta, eos corrupti praesentium non voluptate accusantium ne</p>
+                                <div id="siri-container"></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>r
+
+
+    </div>
+
+    <!--Jquery  -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
 
     <!--Bootsrap-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
-    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 
     <!--particle js-->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js'></script>
+    <script src='https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js'></script>
 
     <!-- <script src="script.js"></script> -->
 
+    <!-- siri wave-->
+
+    <script src="https://unpkg.com/siriwave/dist/siriwave.umd.min.js"></script>
+
     <!-- Textllate js-->
-    <script src="assets/vendore/texllate/jquery.lettering.js" > </script>
-    <script src="assets/vendore/texllate/jquery.fittext.js" > </script>
+    <script src="assets/vendore/texllate/jquery.lettering.js"> </script>
+    <script src="assets/vendore/texllate/jquery.fittext.js"> </script>
     <script src="http://jschr.github.io/textillate/jquery.textillate.js"></script>
 
     <script src="main.js"></script>
     <script src="/eel.js"></script>
-    
+
 
 </body>
+
 </html>
