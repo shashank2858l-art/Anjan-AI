@@ -40,4 +40,10 @@ $(document).ready(function () {
         },
     });
 
+    $('#MicBtn').click(function(){
+        eel.playAssistentSound1()
+        $('#Ovel').attr('hidden',true);
+        $('#SiriwWve').attr('hidden',false);
+    });
+
 });
